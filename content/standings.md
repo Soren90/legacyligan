@@ -83,7 +83,7 @@ Double Elimination. REL (To be determined).
 |23      |03          |Henrik Månsson   	          | |  | 3 | 0 | X | X | X | X | X | X |
 |24      |03          |Emil Johansson       	      | |  | X | X | 3 | X | X | X | X | X |
 |25      |03          |Giacomo Colombo    	        | |  | X | X | X | X | 3 | X | X | X |
-|26      |00          |Peter Larsson    	          | |  | 0 | X | X | X | X | X | X | X |
+|26      |00          |Peter Larsson    	          | |  | X | 0 | X | X | X | X | X | X |
 
 
 {{< /table >}}
